@@ -1,8 +1,8 @@
-# AstroNvim Template
+# AstroNvim Keer
 
 **NOTE:** This is for AstroNvim v7+
 
-A template for getting started with [AstroNvim](https://github.com/AstroNvim/AstroNvim)
+A template for getting started with [AstroNvim](https://github.com/AstroNvim/AstroNvim), forked from [AstroNvim/template](https://github.com/AstroNvim/template).
 
 ## 🛠️ Installation
 
@@ -15,16 +15,19 @@ mv ~/.local/state/nvim ~/.local/state/nvim.bak
 mv ~/.cache/nvim ~/.cache/nvim.bak
 ```
 
-#### Create a new user repository from this template
+or
 
-Press the "Use this template" button above to create a new repository to store your user configuration.
-
-You can also just clone this repository directly if you do not want to track your user configuration in GitHub.
+```shell
+rm -rf ~/.config/nvim
+rm -rf ~/.local/share/nvim 
+rm -rf ~/.local/state/nvim
+rm -rf ~/.cache/nvim
+```
 
 #### Clone the repository
 
 ```shell
-git clone https://github.com/<your_user>/<your_repository> ~/.config/nvim
+git clone git@github.com:keer2345/AstroNvim-keer.git ~/.config/nvim
 ```
 
 #### Start Neovim
@@ -32,3 +35,8 @@ git clone https://github.com/<your_user>/<your_repository> ~/.config/nvim
 ```shell
 nvim
 ```
+
+## Materials
+
+## Setup
+- [AstroNvim Documentation with Setup](https://docs.astronvim.com/#-setup)
