@@ -15,6 +15,7 @@ return {
     colorscheme = "catppuccin",
     -- colorscheme = "gruvbox",
     -- colorscheme = "dracula",
+    -- colorscheme = "cyberdream",
 
     -- AstroUI allows you to easily modify highlight groups easily for any and all colorschemes
     highlights = {
