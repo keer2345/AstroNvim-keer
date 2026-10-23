@@ -1,5 +1,7 @@
 # Getting Start
-
+## 参考
+- [alex289/astronvim_config](https://github.com/alex289/astronvim_config)
+- [30分钟打造 AI 编程神器](https://zhuanlan.zhihu.com/p/1994127486221575639)
 ## 核心功能
 - 文件浏览器 [neo-tree](https://github.com/nvim-neo-tree/neo-tree.nvim)
 - 自动补全 [Blink.cmp](https://github.com/saghen/blink.cmp)
