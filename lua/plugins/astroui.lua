@@ -12,7 +12,10 @@ return {
   opts = {
     -- change colorscheme
     -- colorscheme = "astrodark",
-    colorscheme = "catppuccin",
+    -- colorscheme = "catppuccin",
+    colorscheme = "zenbones",
+    -- 同系列变体：zenburned（最像经典 zenburn）、forestbones、nordbones、
+    -- rosebones、tokyobones、zenwritten 等，改上面这一行即可切换
     -- colorscheme = "gruvbox",
     -- colorscheme = "dracula",
     -- colorscheme = "cyberdream",
