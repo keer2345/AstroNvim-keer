@@ -13,11 +13,11 @@ return {
     -- change colorscheme
     -- colorscheme = "astrodark",
     -- colorscheme = "catppuccin",
-    colorscheme = "zenbones",
+    -- colorscheme = "zenbones",
     -- 同系列变体：zenburned（最像经典 zenburn）、forestbones、nordbones、
     -- rosebones、tokyobones、zenwritten 等，改上面这一行即可切换
     -- colorscheme = "gruvbox",
-    -- colorscheme = "dracula",
+    colorscheme = "dracula",
     -- colorscheme = "cyberdream",
 
     -- AstroUI allows you to easily modify highlight groups easily for any and all colorschemes
