@@ -11,15 +11,17 @@
 - 语法高亮 [Treesitter](https://github.com/nvim-treesitter/nvim-treesitter)
 
 ## 系统要求
-在 Archlinx 下安装：
-- NeoVim
-- nerd fonts hack (ttf-hack-nerd)
-- tree-sitter cli
-- ripgrep
-- lazygit
-- bottom
-- python 
-- node
+在 Arch Linux 下安装必需项：
+- Neovim
+- Nerd Fonts（如 `ttf-hack-nerd`）
+- `tree-sitter-cli`
+- `ripgrep`
+- `python`
+- `node`
+
+可选工具：
+- `lazygit`
+- `bottom`
 
 ## 设置
 ### LSP, Language parser, Debugger
@@ -28,7 +30,8 @@
 - Debugger `:DapInstall python`
 ### 插件管理
 - `:Lazy`
-- `:Lazy check` (`<leader>pu`) to check for plugin updates
-- `:Lazy update` (`<leader>pU`) to apply any pending plugin updates
-- `:Lazy sync` (`<leader>pS`) to update and clean plugins
-- `:Lazy clean` to remove any disabled or unused plugins.
+- `:Lazy check`（`<Leader>pu`）：检查插件更新
+- `:Lazy update`（`<Leader>pU`）：应用待更新的插件
+- `:Lazy sync`（`<Leader>pS`）：更新并清理插件
+- `:Lazy clean`：移除已禁用或未使用的插件
+- `:AstroUpdate`（`<Leader>pa`）：更新 Lazy 插件、Treesitter 解析器和 Mason 包

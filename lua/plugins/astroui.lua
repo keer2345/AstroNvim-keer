@@ -1,5 +1,3 @@
--- if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
-
 -- AstroUI provides the basis for configuring the AstroNvim User Interface
 -- Configuration documentation can be found with `:h astroui`
 -- NOTE: We highly recommend setting up the Lua Language Server (`:LspInstall lua_ls`)
@@ -11,14 +9,8 @@ return {
   ---@type AstroUIOpts
   opts = {
     -- change colorscheme
-    -- colorscheme = "astrodark",
-    -- colorscheme = "catppuccin",
-    -- colorscheme = "zenbones",
-    -- 同系列变体：zenburned（最像经典 zenburn）、forestbones、nordbones、
-    -- rosebones、tokyobones、zenwritten 等，改上面这一行即可切换
-    -- colorscheme = "gruvbox",
+    -- 内置可选：astrodark / astrolight；其他配色需在 lua/community.lua 中启用
     colorscheme = "dracula",
-    -- colorscheme = "cyberdream",
 
     -- AstroUI allows you to easily modify highlight groups easily for any and all colorschemes
     highlights = {

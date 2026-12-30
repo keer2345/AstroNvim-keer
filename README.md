@@ -2,7 +2,7 @@
 
 **NOTE:** This is for AstroNvim v7+
 
-A template for getting started with [AstroNvim](https://github.com/AstroNvim/AstroNvim), forked from [AstroNvim/template](https://github.com/AstroNvim/template).
+Personal Neovim configuration based on [AstroNvim](https://github.com/AstroNvim/AstroNvim), forked from [AstroNvim/template](https://github.com/AstroNvim/template).
 
 ## 🛠️ Installation
 
@@ -15,19 +15,14 @@ mv ~/.local/state/nvim ~/.local/state/nvim.bak
 mv ~/.cache/nvim ~/.cache/nvim.bak
 ```
 
-or
-
-```shell
-rm -rf ~/.config/nvim
-rm -rf ~/.local/share/nvim 
-rm -rf ~/.local/state/nvim
-rm -rf ~/.cache/nvim
-```
-
 #### Clone the repository
 
 ```shell
+# SSH
 git clone git@github.com:keer2345/AstroNvim-keer.git ~/.config/nvim
+
+# 或者 HTTPS
+git clone https://github.com/keer2345/AstroNvim-keer.git ~/.config/nvim
 ```
 
 #### Start Neovim
@@ -36,7 +31,14 @@ git clone git@github.com:keer2345/AstroNvim-keer.git ~/.config/nvim
 nvim
 ```
 
+## 分支说明
+
+- `main`：跟踪 AstroNvim v7 模板基线
+- `dev`：个人配置开发分支
+- `keer`：推送到远程的个人配置分支（当前与 `dev` 指向同一提交）
+
 ## Materials
 
-## Setup
+- [入门说明](docs/ch01-getting-start.md)
+- [主题配置](docs/ch02-theme.md)
 - [AstroNvim Documentation with Setup](https://docs.astronvim.com/#-setup)
